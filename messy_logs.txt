@@ -1,0 +1,5 @@
+Mar 15 10:25:01 ubuntu-server root: Malware downloaded
+Feb 10 08:11:22 ubuntu-server kernel: System booted
+Mar 15 10:20:30 ubuntu-server sshd: Accepted password for root
+Apr 01 12:00:00 ubuntu-server user: Database deleted
+Mar 15 10:22:15 ubuntu-server firewall: Port 22 opened
